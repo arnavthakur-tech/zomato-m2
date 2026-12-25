@@ -1,0 +1,6 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Raw reviews: may contain personal details, and can be fetched again
+data/
