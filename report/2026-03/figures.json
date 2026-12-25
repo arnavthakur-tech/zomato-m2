@@ -1,0 +1,383 @@
+{
+ "period": "2026-03",
+ "label": "March 2026",
+ "unit": "day",
+ "hindi_reviews": 72,
+ "dates": "01/03/2026 to 31/03/2026",
+ "missing_days": [],
+ "data": {
+  "summary": [
+   {
+    "reviews": 29969,
+    "average": 4.31,
+    "positive_pct": 84.1,
+    "negative": 3768,
+    "negative_pct": 12.6,
+    "negative_replied_pct": 2.9,
+    "specific": 2335,
+    "specific_pct": 62.0,
+    "support": 844,
+    "support_plus": 509,
+    "support_plus_pct": 60.3
+   }
+  ],
+  "ratings": [
+   {
+    "rating": "5 star",
+    "reviews": 21043,
+    "share_pct": 70.2,
+    "replies": 154,
+    "replied_pct": 0.7
+   },
+   {
+    "rating": "4 star",
+    "reviews": 4161,
+    "share_pct": 13.9,
+    "replies": 33,
+    "replied_pct": 0.8
+   },
+   {
+    "rating": "3 star",
+    "reviews": 997,
+    "share_pct": 3.3,
+    "replies": 11,
+    "replied_pct": 1.1
+   },
+   {
+    "rating": "2 star",
+    "reviews": 445,
+    "share_pct": 1.5,
+    "replies": 8,
+    "replied_pct": 1.8
+   },
+   {
+    "rating": "1 star",
+    "reviews": 3323,
+    "share_pct": 11.1,
+    "replies": 102,
+    "replied_pct": 3.1
+   }
+  ],
+  "themes": [
+   {
+    "theme": "Customer support",
+    "reviews": 844,
+    "share_pct": 36.1,
+    "replied_pct": 6.5
+   },
+   {
+    "theme": "Late or failed delivery",
+    "reviews": 807,
+    "share_pct": 34.6,
+    "replied_pct": 4.0
+   },
+   {
+    "theme": "Prices, fees and offers",
+    "reviews": 663,
+    "share_pct": 28.4,
+    "replied_pct": 3.2
+   },
+   {
+    "theme": "Refunds and cancellations",
+    "reviews": 504,
+    "share_pct": 21.6,
+    "replied_pct": 3.4
+   },
+   {
+    "theme": "Food quality and packing",
+    "reviews": 261,
+    "share_pct": 11.2,
+    "replied_pct": 3.4
+   },
+   {
+    "theme": "Wrong or missing items",
+    "reviews": 169,
+    "share_pct": 7.2,
+    "replied_pct": 4.1
+   },
+   {
+    "theme": "Payment and cash on delivery",
+    "reviews": 160,
+    "share_pct": 6.9,
+    "replied_pct": 2.5
+   },
+   {
+    "theme": "App faults and login",
+    "reviews": 67,
+    "share_pct": 2.9,
+    "replied_pct": 3.0
+   },
+   {
+    "theme": "Rider behaviour",
+    "reviews": 50,
+    "share_pct": 2.1,
+    "replied_pct": 6.0
+   }
+  ],
+  "overlap": [
+   {
+    "theme": "Late or failed delivery",
+    "reviews": 270,
+    "share_pct": 32.0
+   },
+   {
+    "theme": "Refunds and cancellations",
+    "reviews": 192,
+    "share_pct": 22.7
+   },
+   {
+    "theme": "Prices, fees and offers",
+    "reviews": 85,
+    "share_pct": 10.1
+   },
+   {
+    "theme": "Wrong or missing items",
+    "reviews": 83,
+    "share_pct": 9.8
+   },
+   {
+    "theme": "Food quality and packing",
+    "reviews": 81,
+    "share_pct": 9.6
+   }
+  ],
+  "daily": [
+   {
+    "date": "2026-03-01",
+    "reviews": 1146,
+    "negative": 117,
+    "negative_pct": 10.2
+   },
+   {
+    "date": "2026-03-02",
+    "reviews": 766,
+    "negative": 60,
+    "negative_pct": 7.8
+   },
+   {
+    "date": "2026-03-03",
+    "reviews": 857,
+    "negative": 95,
+    "negative_pct": 11.1
+   },
+   {
+    "date": "2026-03-04",
+    "reviews": 891,
+    "negative": 99,
+    "negative_pct": 11.1
+   },
+   {
+    "date": "2026-03-05",
+    "reviews": 834,
+    "negative": 87,
+    "negative_pct": 10.4
+   },
+   {
+    "date": "2026-03-06",
+    "reviews": 819,
+    "negative": 88,
+    "negative_pct": 10.7
+   },
+   {
+    "date": "2026-03-07",
+    "reviews": 1017,
+    "negative": 112,
+    "negative_pct": 11.0
+   },
+   {
+    "date": "2026-03-08",
+    "reviews": 1542,
+    "negative": 187,
+    "negative_pct": 12.1
+   },
+   {
+    "date": "2026-03-09",
+    "reviews": 875,
+    "negative": 96,
+    "negative_pct": 11.0
+   },
+   {
+    "date": "2026-03-10",
+    "reviews": 910,
+    "negative": 93,
+    "negative_pct": 10.2
+   },
+   {
+    "date": "2026-03-11",
+    "reviews": 1516,
+    "negative": 196,
+    "negative_pct": 12.9
+   },
+   {
+    "date": "2026-03-12",
+    "reviews": 1546,
+    "negative": 206,
+    "negative_pct": 13.3
+   },
+   {
+    "date": "2026-03-13",
+    "reviews": 1006,
+    "negative": 93,
+    "negative_pct": 9.2
+   },
+   {
+    "date": "2026-03-14",
+    "reviews": 989,
+    "negative": 104,
+    "negative_pct": 10.5
+   },
+   {
+    "date": "2026-03-15",
+    "reviews": 1172,
+    "negative": 119,
+    "negative_pct": 10.2
+   },
+   {
+    "date": "2026-03-16",
+    "reviews": 829,
+    "negative": 90,
+    "negative_pct": 10.9
+   },
+   {
+    "date": "2026-03-17",
+    "reviews": 533,
+    "negative": 92,
+    "negative_pct": 17.3
+   },
+   {
+    "date": "2026-03-18",
+    "reviews": 605,
+    "negative": 136,
+    "negative_pct": 22.5
+   },
+   {
+    "date": "2026-03-19",
+    "reviews": 548,
+    "negative": 96,
+    "negative_pct": 17.5
+   },
+   {
+    "date": "2026-03-20",
+    "reviews": 520,
+    "negative": 90,
+    "negative_pct": 17.3
+   },
+   {
+    "date": "2026-03-21",
+    "reviews": 644,
+    "negative": 119,
+    "negative_pct": 18.5
+   },
+   {
+    "date": "2026-03-22",
+    "reviews": 674,
+    "negative": 100,
+    "negative_pct": 14.8
+   },
+   {
+    "date": "2026-03-23",
+    "reviews": 490,
+    "negative": 86,
+    "negative_pct": 17.6
+   },
+   {
+    "date": "2026-03-24",
+    "reviews": 1380,
+    "negative": 164,
+    "negative_pct": 11.9
+   },
+   {
+    "date": "2026-03-25",
+    "reviews": 1437,
+    "negative": 194,
+    "negative_pct": 13.5
+   },
+   {
+    "date": "2026-03-26",
+    "reviews": 233,
+    "negative": 37,
+    "negative_pct": 15.9
+   },
+   {
+    "date": "2026-03-27",
+    "reviews": 183,
+    "negative": 22,
+    "negative_pct": 12.0
+   },
+   {
+    "date": "2026-03-28",
+    "reviews": 1558,
+    "negative": 195,
+    "negative_pct": 12.5
+   },
+   {
+    "date": "2026-03-29",
+    "reviews": 1832,
+    "negative": 239,
+    "negative_pct": 13.0
+   },
+   {
+    "date": "2026-03-30",
+    "reviews": 1230,
+    "negative": 159,
+    "negative_pct": 12.9
+   },
+   {
+    "date": "2026-03-31",
+    "reviews": 1387,
+    "negative": 197,
+    "negative_pct": 14.2
+   }
+  ],
+  "hours": [
+   {
+    "window": "6 to 9 am",
+    "reviews": 520,
+    "negative": 81,
+    "negative_pct": 15.6
+   },
+   {
+    "window": "9 am to noon",
+    "reviews": 2107,
+    "negative": 208,
+    "negative_pct": 9.9
+   },
+   {
+    "window": "Noon to 3 pm",
+    "reviews": 6373,
+    "negative": 637,
+    "negative_pct": 10.0
+   },
+   {
+    "window": "3 to 6 pm",
+    "reviews": 4450,
+    "negative": 554,
+    "negative_pct": 12.4
+   },
+   {
+    "window": "6 to 9 pm",
+    "reviews": 7809,
+    "negative": 734,
+    "negative_pct": 9.4
+   },
+   {
+    "window": "9 pm to midnight",
+    "reviews": 6055,
+    "negative": 1020,
+    "negative_pct": 16.8
+   },
+   {
+    "window": "Midnight to 3 am",
+    "reviews": 2180,
+    "negative": 423,
+    "negative_pct": 19.4
+   },
+   {
+    "window": "3 to 6 am",
+    "reviews": 475,
+    "negative": 111,
+    "negative_pct": 23.4
+   }
+  ]
+ }
+}

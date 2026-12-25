@@ -1,0 +1,27 @@
+{
+  "title": "Reviews are getting slightly better, but support is still the top complaint.",
+  "intro": "Among unhappy users who gave a reason, customer support was the most common complaint in all three months, ahead of late delivery and prices.",
+  "reasons_heading": "Support, late delivery and prices drive the complaints",
+  "support_heading": "Support is usually the second failure",
+  "support_text": "Users describe a late order, a missing item or spilled food, then a chatbot with fixed options or a request to send an email. Many say they could not reach a person.",
+  "trend_heading": "The negative share eased a little each month",
+  "trend_text": "It was 22.7% in September, 21.1% in October and 20.4% in November. The average rating rose from 3.92 to 4.01. No single day stands out as an incident.",
+  "hours_heading": "Reviews turn more negative after 9 pm",
+  "hours_text": "Between 3 and 9 am there are few reviews, so read those two bars with care.",
+  "hot_hours": ["9 pm to midnight", "Midnight to 3 am"],
+  "ratings_heading": "Replies were rare until October, then rose sharply",
+  "ratings_text": "Zomato replied to 1.5% of September's negative reviews, 37.0% of October's and 48.6% of November's. Over the three months, more replies went to 5-star reviews than to 1-star and 2-star reviews combined.",
+  "examples": [
+    {"heading": "Support", "text": "Items were missing on several orders. Each time the customer was told to send an email, with no way to speak to anyone.", "review_id": "95e51117"},
+    {"heading": "Delivery", "text": "The app showed 10 minutes left for an hour while the rider kept changing. The customer gave up and cancelled.", "review_id": "a981ceb2"},
+    {"heading": "Refunds", "text": "The order came an hour late and the food was spoilt. The promised refund had not arrived months later.", "review_id": "56832c58"},
+    {"heading": "Prices", "text": "The customer saw the platform fee rise almost monthly, plus a new ₹6 charge for paying cash on delivery.", "review_id": "9e88fcc8"}
+  ],
+  "actions": [
+    {"heading": "Give order problems a quick route to a person", "text": "Start with missing items, wrong items and refunds, where users say the chatbot and email route fails them."},
+    {"heading": "Check delivery estimates against actual times", "text": "Look at late rider assignment and at riders carrying several orders, which users link to delays and cold food."},
+    {"heading": "Show the full cost earlier", "text": "Review how platform, delivery and cash on delivery charges are explained before payment."},
+    {"heading": "Point replies at unhappy users first", "text": "About half of November's negative reviews still had no reply. Payment and app complaints got the fewest replies among the problems listed above."}
+  ],
+  "comparison_note": "The monthly figures in the text were counted from the same review file with the same rules. This period includes November 2026, so it should not be compared with the separate November report. There is no earlier report to compare with."
+}

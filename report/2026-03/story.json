@@ -1,0 +1,27 @@
+{
+  "title": "Most users are happy. Support and late orders drive the complaints.",
+  "intro": "Among unhappy users who gave a reason, customer support was the most common complaint, just ahead of late delivery. Prices came third, but led from 24 March onwards.",
+  "reasons_heading": "Support, late delivery and prices drive the complaints",
+  "support_heading": "Support is usually the second failure",
+  "support_text": "Users describe a late order or a refused refund, then an AI chat that repeats itself or closes before the problem is solved. Many say they could not reach a person.",
+  "trend_heading": "The mid-month rise came from fewer happy reviews, not more complaints",
+  "trend_text": "The share was highest from 17 to 23 March, at 17.9%. Complaints did not increase that week, but there were about half as many 4 and 5-star reviews a day as before. Very few reviews are available for 26 and 27 March, so read those two days with care.",
+  "hours_heading": "Reviews turn more negative after 9 pm",
+  "hours_text": "Between 3 and 9 am there are few reviews, so read those two bars with care.",
+  "hot_hours": ["9 pm to midnight", "Midnight to 3 am"],
+  "ratings_heading": "Very few reviews got a reply",
+  "ratings_text": "Zomato replied to about 1% of all reviews, and to 2.9% of negative ones.",
+  "examples": [
+    {"heading": "Support", "text": "The order never arrived, and the chatbot would not let the customer speak to a person.", "review_id": "19b72226"},
+    {"heading": "Delivery", "text": "The app showed 20 minutes, but food took almost an hour because riders seemed to carry several orders.", "review_id": "7eba8abf"},
+    {"heading": "Refunds", "text": "The wrong order was delivered. Support promised a refund, then refused it after several days of follow-ups.", "review_id": "85495404"},
+    {"heading": "Prices", "text": "Platform, delivery and surge fees brought the cost to nearly double the menu price. The customer uninstalled the app.", "review_id": "028008bd"}
+  ],
+  "actions": [
+    {"heading": "Give order problems a quick route to a person", "text": "Start with orders that never arrive, wrong items and refused refunds, where users say the chat fails them."},
+    {"heading": "Check delivery estimates against actual times", "text": "Look at riders carrying several orders, which users link to delays and cold food."},
+    {"heading": "Find out why price complaints rose in late March", "text": "They went from about 18 a day before 24 March to about 32 a day after. There were more reviews overall, but their share of complaints rose too."},
+    {"heading": "Reply to negative reviews", "text": "Almost all of them went unanswered. Start with support and delivery complaints."}
+  ],
+  "comparison_note": "Compared with September to November 2026, March had a lower negative share (12.6% against 21.5%) and a higher average rating (4.31 against 3.97). Negative reviews per day were similar (about 122 against 133). The larger difference was in 4 and 5-star reviews, at about 813 a day in March against 459 later. From early on 26 March to the end of 27 March, Google Play returned only a small fraction of the usual reviews, so some are probably missing. Daily figures in the text were counted from the same review file."
+}

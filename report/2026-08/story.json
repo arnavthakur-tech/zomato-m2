@@ -1,0 +1,27 @@
+{
+  "title": "More than one in five reviews were negative. Support and late orders led the complaints.",
+  "intro": "Among unhappy users who gave a reason, customer support was the most common complaint, ahead of late delivery and prices.",
+  "reasons_heading": "Support, late delivery and prices drive the complaints",
+  "support_heading": "Support is usually the second failure",
+  "support_text": "Users describe a late, wrong or missing order, then a chatbot that repeats itself or a request to send an email. Many say they could not reach a person.",
+  "trend_heading": "Steady, apart from a rise on 7 to 9 August",
+  "trend_text": "The share was 28.5% on those three days and 22.1% on the rest. Compared with the month's other Fridays to Sundays, there were more negative reviews (about 213 a day against 191) and fewer with 4 or 5 stars (500 against 619). Late delivery complaints rose most, to about 47 a day against 34. The reviews do not show why.",
+  "hours_heading": "Reviews turn more negative after 9 pm",
+  "hours_text": "Between 3 and 9 am there are few reviews, so read those two bars with care.",
+  "hot_hours": ["9 pm to midnight", "Midnight to 3 am"],
+  "ratings_heading": "Almost no reviews got a reply",
+  "ratings_text": "Zomato replied to 127 of the 23,058 reviews, and to 2.0% of the negative ones.",
+  "examples": [
+    {"heading": "Support", "text": "The order was running late, but the chatbot offered only fixed options and no way to call anyone.", "review_id": "6c89f61e"},
+    {"heading": "Delivery", "text": "The app showed the rider 5 minutes away for over half an hour. The food arrived cold.", "review_id": "07b16f55"},
+    {"heading": "Refunds", "text": "The order was badly delayed. When the customer asked to cancel, the chatbot said there would be no refund.", "review_id": "7c2a334a"},
+    {"heading": "Prices", "text": "The customer stopped ordering because the platform fee kept rising, with restaurant packing fees on top.", "review_id": "c4eebc6d"}
+  ],
+  "actions": [
+    {"heading": "Give order problems a quick route to a person", "text": "Start with late orders, missing or wrong items and refused refunds, where users say the chatbot and email route fails them."},
+    {"heading": "Look into 7 to 9 August", "text": "Check delivery times and rider availability for those days against other weekends, to see what was behind the extra late delivery complaints."},
+    {"heading": "Review cancellation charges on late orders", "text": "Users object to losing their money when they cancel an order that is already well past its estimate."},
+    {"heading": "Show the full cost earlier", "text": "Review how platform, delivery and packing charges are explained before payment."}
+  ],
+  "comparison_note": "August's negative share was much higher than March 2026 (22.7% against 12.6%) and slightly higher than September to November 2026 (21.5%). Since March, negative reviews rose from about 122 to 169 a day, and 4 and 5-star reviews fell from about 813 to 539 a day. Some reviews for 26 and 27 March are probably missing. Every day in August has reviews, and none has an unusually low count. Daily averages in the text were counted from the same review files."
+}

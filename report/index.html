@@ -1,0 +1,217 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.zr{--red:#e23744;--quiet:var(--cds-chart-muted);max-width:1120px;margin:0 auto;color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:16px;line-height:1.5}
+.zr *{box-sizing:border-box;min-width:0}
+.zr-top{background:#cb202d;color:#fff;border-radius:var(--cds-radius);padding:clamp(20px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px 48px;align-items:center}
+.zr-top p{margin:0;max-width:62ch}
+.zr-top h1{font-size:clamp(30px,4.2vw,44px);line-height:1.08;font-weight:700;margin:10px 0 16px;max-width:20ch;text-wrap:balance}
+.zr-kpis{display:grid;grid-template-columns:1fr 1fr;gap:24px 28px}
+.zr-kpis b{display:block;font-size:clamp(32px,4vw,44px);line-height:1.15;font-weight:700;font-variant-numeric:tabular-nums}
+.zr-kpis span{font-size:14px}
+.zr section{padding:32px 0;border-bottom:1px solid var(--color-border-line)}
+.zr h2{font-size:24px;line-height:1.2;font-weight:700;margin:0 0 8px;max-width:34ch;text-wrap:balance}
+.zr h3{font-size:16px;font-weight:700;margin:0 0 4px}
+.zr section>p{margin:0 0 18px;max-width:68ch}
+.zr-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 48px}
+.zr table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.zr th{font-size:13px;font-weight:500;color:var(--color-fg-muted);text-align:left;padding:0 0 8px;vertical-align:bottom}
+.zr td{padding:7px 0;vertical-align:middle}
+.zr .n{text-align:right;padding-left:12px;white-space:nowrap}
+.zr .name{padding-right:12px}
+.zr .bar{display:flex;align-items:center;gap:8px}
+.zr .bar i{display:block;height:16px;border-radius:0 4px 4px 0;background:var(--quiet);flex:none}
+.zr .hot .bar i{background:var(--red)}
+.zr .hot .name{font-weight:700}
+.zr .themes .name{width:34%}.zr .themes .wide{width:40%}
+.zr .small .name{width:36%}
+.zr-line{position:relative;min-height:240px}
+.zr-line svg{display:block;width:100%;height:240px;overflow:visible}
+.zr-line text{font-size:13px;fill:var(--cds-text-secondary)}
+.zr-tip{position:absolute;top:0;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 10px;font-size:13px;white-space:nowrap}
+.zr-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px;margin-top:18px}
+.zr-cards p{margin:0 0 6px}
+.zr-cards code{font-size:13px;color:var(--color-fg-muted)}
+.zr ol{margin:12px 0 0;padding:0;list-style:none}
+.zr ol li{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 32px;padding:16px 0;border-top:1px solid var(--color-border-line)}
+.zr ol p{margin:0}
+.zr details{padding:20px 0}
+.zr summary{cursor:pointer;font-weight:700;min-height:32px}
+.zr details li{margin:6px 0;max-width:75ch}
+@media(max-width:560px){.zr table{font-size:14px}.zr .themes .name{width:32%}.zr .themes .wide{width:34%}}
+</style>
+<div class="zr">
+  <header class="zr-top">
+    <div>
+    <p>Zomato on Google Play: leadership report, November 2026</p>
+    <h1 id="title">Most users are happy. When an order goes wrong, support makes it worse.</h1>
+    <p><b data-draw="n" data-source="summary" data-field="positive_pct" data-row="0" data-unit="%">—</b> of written reviews gave 4 or 5 stars. Among unhappy users who gave a reason, customer support was the most common complaint, ahead of late delivery and prices.</p>
+    </div>
+    <div class="zr-kpis" id="key-figures">
+    <div><b data-draw="n" data-source="summary" data-field="reviews" data-row="0">—</b><span>written reviews, in English</span></div>
+    <div><b data-draw="n" data-source="summary" data-field="average" data-row="0">—</b><span>average stars, out of 5</span></div>
+    <div><b data-draw="n" data-source="summary" data-field="negative_pct" data-row="0" data-unit="%">—</b><span>negative (1 or 2 stars)</span></div>
+    <div><b data-draw="n" data-source="summary" data-field="negative_replied_pct" data-row="0" data-unit="%">—</b><span>of negative reviews got a reply from Zomato</span></div>
+  </div>
+  </header>
+
+  <section id="reasons" data-embeddable>
+    <h2>Support, late delivery and prices drive the complaints</h2>
+    <p>Share of the <b data-draw="n" data-source="summary" data-field="specific" data-row="0">—</b> negative reviews that named a specific problem. One review can name several, so the shares add up to more than 100%.</p>
+    <table class="themes" data-source="themes" data-row-key="theme">
+      <thead><tr><th class="name" data-field="theme">Problem</th><th class="wide" data-field="share_pct">Share of reviews</th><th class="n" data-field="reviews">Reviews</th><th class="n" data-field="replied_pct">Got a reply</th></tr></thead>
+      <tbody data-draw="themes"></tbody>
+    </table>
+  </section>
+
+  <section id="support" class="zr-two">
+    <div>
+      <h2>Support is usually the second failure</h2>
+      <p><b data-draw="n" data-source="summary" data-field="support_plus_pct" data-row="0" data-unit="%">—</b> of support complaints also named another problem. Users describe a late order or a missing item, then a chatbot that could not fix it or a request to send an email.</p>
+    </div>
+    <div id="support-chart" data-embeddable>
+      <h3>What else support complaints mention</h3>
+      <table class="small" data-source="overlap" data-row-key="theme">
+        <thead><tr><th class="name" data-field="theme">Problem</th><th data-field="share_pct">Share of support complaints</th></tr></thead>
+        <tbody data-draw="overlap"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="month" data-embeddable>
+    <h2>The negative share held steady all month</h2>
+    <p>Negative reviews as a share of each day's reviews. No day stands out as an incident, which points to everyday problems and not a one-off outage.</p>
+    <div class="zr-line" data-draw="daily" data-source="daily"></div>
+  </section>
+
+  <div class="zr-two">
+    <section id="hours" data-embeddable>
+      <h2>Reviews turn more negative after 9 pm</h2>
+      <p>Negative share by the time the review was written, in Indian time. Between 3 and 9 am there are few reviews, so read those two bars with care.</p>
+      <table class="small" data-source="hours" data-row-key="window">
+        <thead><tr><th class="name" data-field="window">Time written</th><th data-field="negative_pct">Negative share</th><th class="n" data-field="reviews">Reviews</th></tr></thead>
+        <tbody data-draw="hours"></tbody>
+      </table>
+    </section>
+    <section id="ratings" data-embeddable>
+      <h2>5-star reviews get more replies than 1-star ones</h2>
+      <p>Zomato replied to a larger share of 1-star reviews, but sent more replies in total to people who were already happy.</p>
+      <table class="small" data-source="ratings" data-row-key="rating">
+        <thead><tr><th class="name" data-field="rating">Rating</th><th data-field="share_pct">Share of reviews</th><th class="n" data-field="replies">Replies</th><th class="n" data-field="replied_pct">Got a reply</th></tr></thead>
+        <tbody data-draw="ratings"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <section id="examples">
+    <h2>What it looks like for a customer</h2>
+    <p>Four real reviews, summarised in our words. The code finds the original in the review file.</p>
+    <div class="zr-cards">
+      <div><h3>Support</h3><p>An item was missing. The AI chat offered a ₹99 coupon for the same restaurant, worth less than the item.</p><code>2e043c77</code></div>
+      <div><h3>Delivery</h3><p>The app showed 30 to 35 minutes before the order, then 50 to 55 minutes right after it.</p><code>0fc4c2f3</code></div>
+      <div><h3>Refunds</h3><p>The customer asked to cancel within two minutes and was refused a refund of ₹266.</p><code>458d8987</code></div>
+      <div><h3>Prices</h3><p>Dishes were listed at almost double the restaurant's price, with platform and delivery fees on top.</p><code>81c4bbda</code></div>
+    </div>
+  </section>
+
+  <section id="actions">
+    <h2>Suggested actions to discuss</h2>
+    <p>These are suggestions based on the reviews alone. Owners and dates still need to be agreed.</p>
+    <ol>
+      <li><h3>Give order problems a quick route to a person</h3><p>Start with missing items, wrong items and refunds, where users say the chatbot and email route fails them.</p></li>
+      <li><h3>Check delivery estimates against actual times</h3><p>Look at estimates that change after payment and at riders carrying several orders, especially after 9 pm.</p></li>
+      <li><h3>Show the full cost earlier</h3><p>Review how platform, packing and cancellation fees are shown before payment.</p></li>
+      <li><h3>Reply to negative reviews first</h3><p>Payment and app complaints get the fewest replies among the problems listed above.</p></li>
+    </ol>
+  </section>
+
+  <details>
+    <summary>How these figures were made, and their limits</summary>
+    <ul>
+      <li>The data is public Google Play reviews written in English and dated 1 to 30 November 2026. It leaves out ratings without a comment, so the average will not match the score shown on the Play Store. The 60 reviews listed as Hindi are not included.</li>
+      <li>Problems were found with fixed keyword rules, spot-checked by reading samples. Treat the shares as good estimates, not exact counts. Some reviews in Hindi or with unusual spelling are missed.</li>
+      <li>Only <span data-draw="n" data-source="summary" data-field="specific_pct" data-row="0" data-unit="%">—</span> of negative reviews named a specific problem. The rest were mostly short, such as "worst app".</li>
+      <li>This is the first report, so there is no earlier month to compare with.</li>
+      <li>People who write reviews are not a random sample of customers. Use this to find problems, not to measure how common they are across all orders.</li>
+    </ul>
+  </details>
+</div>
+<script>
+{
+  const num = d3.format(',');
+  dash.draw('n', (el) => {
+    const g = dash.data(el.dataset.source);
+    const v = g.status === 'ok' ? g.data[+el.dataset.row]?.[el.dataset.field] : null;
+    el.textContent = v == null ? '—' : num(+v) + (el.dataset.unit || '');
+  });
+
+  // Rows of a table: a name, a bar with its value, then plain number columns.
+  const table = (id, name, value, rest, hot) => dash.draw(id, (body) => {
+    const g = dash.data(id);
+    if (g.status !== 'ok') {
+      body.replaceChildren();
+      if (g.status === 'error') body.insertRow().insertCell().textContent = 'These figures could not be loaded.';
+      return;
+    }
+    const max = d3.max(g.data, (r) => +r[value]);
+    body.replaceChildren(...g.data.map((r, i) => {
+      const tr = document.createElement('tr');
+      if (hot(r, i)) tr.className = 'hot';
+      const a = tr.insertCell(); a.className = 'name'; a.textContent = r[name];
+      const b = tr.insertCell(); const box = document.createElement('div'); box.className = 'bar';
+      const bar = document.createElement('i'); bar.style.width = `calc((100% - 58px) * ${+r[value] / max})`;
+      const label = document.createElement('span'); label.textContent = `${r[value]}%`;
+      box.append(bar, label); b.append(box);
+      for (const [key, unit] of rest) {
+        const c = tr.insertCell(); c.className = 'n'; c.textContent = num(+r[key]) + unit;
+      }
+      return tr;
+    }));
+  });
+  table('themes', 'theme', 'share_pct', [['reviews', ''], ['replied_pct', '%']], (r, i) => i < 3);
+  table('overlap', 'theme', 'share_pct', [], (r, i) => i < 2);
+  table('hours', 'window', 'negative_pct', [['reviews', '']], (r) => /^(9 pm|Midnight)/.test(r.window));
+  table('ratings', 'rating', 'share_pct', [['replies', ''], ['replied_pct', '%']], (r) => /^[12]/.test(r.rating));
+
+  const parse = d3.utcParse('%Y-%m-%d'), day = d3.utcFormat('%-d %b');
+  dash.draw('daily', (el) => {
+    const g = dash.data('daily');
+    if (g.status !== 'ok') { el.textContent = g.status === 'error' ? 'This chart could not be loaded.' : '—'; return; }
+    el.replaceChildren();
+    const w = el.clientWidth, h = 240, m = {t: 24, r: 14, b: 28, l: 42};
+    const rows = g.data.map((r) => ({...r, d: parse(r.date), v: +r.negative_pct}));
+    const x = d3.scaleUtc(d3.extent(rows, (r) => r.d), [m.l, w - m.r]);
+    const y = d3.scaleLinear([0, 30], [h - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('role', 'img')
+      .attr('aria-label', 'Line chart of the daily share of negative reviews, which stays between about 16% and 25% all month');
+    for (const t of [0, 10, 20, 30]) {
+      svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--cds-chart-grid)');
+      svg.append('text').attr('x', m.l - 8).attr('y', y(t) + 4).attr('text-anchor', 'end').text(`${t}%`);
+    }
+    const ticks = rows.filter((r, i) => i % 7 === 0);
+    svg.selectAll('.t').data(ticks).join('text').attr('x', (r) => x(r.d)).attr('y', h - 6)
+      .attr('text-anchor', (r, i) => i ? 'middle' : 'start').text((r) => day(r.d));
+    svg.append('path').attr('d', d3.line((r) => x(r.d), (r) => y(r.v))(rows))
+      .style('fill', 'none').style('stroke', 'var(--red)').style('stroke-width', 2).style('stroke-linejoin', 'round');
+    const dot = (r) => svg.append('circle').attr('cx', x(r.d)).attr('cy', y(r.v)).attr('r', 4.5)
+      .style('fill', 'var(--red)').style('stroke', 'var(--color-bg)').style('stroke-width', 2);
+    const hi = d3.greatest(rows, (r) => r.v), lo = d3.least(rows, (r) => r.v);
+    for (const [r, dy, word] of [[hi, -12, 'High'], [lo, 22, 'Low']]) {
+      dot(r);
+      svg.append('text').attr('x', x(r.d)).attr('y', y(r.v) + dy).attr('text-anchor', 'middle').text(`${word} ${r.v}%, ${day(r.d)}`);
+    }
+    const rule = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+    const mark = dot(rows[0]).style('display', 'none');
+    const tip = d3.select(el).append('div').attr('class', 'zr-tip').style('display', 'none');
+    const hide = () => { for (const s of [rule, mark, tip]) s.style('display', 'none'); };
+    svg.on('pointermove pointerdown', (e) => {
+      const r = d3.least(rows, (q) => Math.abs(x(q.d) - d3.pointer(e)[0]));
+      rule.attr('x1', x(r.d)).attr('x2', x(r.d)).style('display', null);
+      mark.attr('cx', x(r.d)).attr('cy', y(r.v)).style('display', null);
+      tip.style('display', null).text(`${day(r.d)}: ${r.v}% negative (${num(+r.negative)} of ${num(+r.reviews)})`);
+      const tw = tip.node().offsetWidth;
+      tip.style('left', `${Math.max(0, Math.min(w - tw, x(r.d) - tw / 2))}px`);
+    }).on('pointerleave', hide);
+  });
+}
+</script>
