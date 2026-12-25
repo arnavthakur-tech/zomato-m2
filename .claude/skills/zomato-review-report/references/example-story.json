@@ -1,0 +1,27 @@
+{
+  "title": "Most users are happy. When an order goes wrong, support makes it worse.",
+  "intro": "Among unhappy users who gave a reason, customer support was the most common complaint, ahead of late delivery and prices.",
+  "reasons_heading": "Support, late delivery and prices drive the complaints",
+  "support_heading": "Support is usually the second failure",
+  "support_text": "Users describe a late order or a missing item, then a chatbot that could not fix it or a request to send an email.",
+  "trend_heading": "The negative share held steady all month",
+  "trend_text": "No day stands out as an incident, which points to everyday problems and not a one-off outage.",
+  "hours_heading": "Reviews turn more negative after 9 pm",
+  "hours_text": "Between 3 and 9 am there are few reviews, so read those two bars with care.",
+  "hot_hours": ["9 pm to midnight", "Midnight to 3 am"],
+  "ratings_heading": "5-star reviews get more replies than 1-star ones",
+  "ratings_text": "Zomato replied to a larger share of 1-star reviews, but sent more replies in total to people who were already happy.",
+  "examples": [
+    {"heading": "Support", "text": "An item was missing. The AI chat offered a ₹99 coupon for the same restaurant, worth less than the item.", "review_id": "2e043c77"},
+    {"heading": "Delivery", "text": "The app showed 30 to 35 minutes before the order, then 50 to 55 minutes right after it.", "review_id": "0fc4c2f3"},
+    {"heading": "Refunds", "text": "The customer asked to cancel within two minutes and was refused a refund of ₹266.", "review_id": "458d8987"},
+    {"heading": "Prices", "text": "Dishes were listed at almost double the restaurant's price, with platform and delivery fees on top.", "review_id": "81c4bbda"}
+  ],
+  "actions": [
+    {"heading": "Give order problems a quick route to a person", "text": "Start with missing items, wrong items and refunds, where users say the chatbot and email route fails them."},
+    {"heading": "Check delivery estimates against actual times", "text": "Look at estimates that change after payment and at riders carrying several orders, especially after 9 pm."},
+    {"heading": "Show the full cost earlier", "text": "Review how platform, packing and cancellation fees are shown before payment."},
+    {"heading": "Reply to negative reviews first", "text": "Payment and app complaints get the fewest replies among the problems listed above."}
+  ],
+  "comparison_note": "This is the first report, so there is no earlier month to compare with."
+}
