@@ -1,0 +1,40 @@
+{
+  "title": "zomato-pm: how the agent works",
+  "subtitle": "Read from left to right. Black boxes are safety checks. Pink boxes are you. Dashed boxes are gaps.",
+  "columns": ["1. Who starts it", "2. The agent", "3. Skills", "4. Scripts and connections", "5. Checks before anything leaves", "6. What comes out"],
+  "boxes": [
+    {"key": "you", "col": 0, "row": 0, "kind": "you", "title": "You", "body": "Ask for a report, an email or both. Answer its questions, and approve what it remembers.", "file": "\"Zomato pm, ...\""},
+    {"key": "main", "col": 0, "row": 1, "kind": "box", "title": "Main chat", "body": "Starts zomato-pm, asks you its questions and passes your answers back. Runs long fetches and keeps this board current.", "file": "CLAUDE.md"},
+    {"key": "agent", "col": 1, "row": 0, "kind": "box", "title": "zomato-pm agent", "body": "Picks the right skill and follows it from start to finish. When you want both, it does the report first, then the email.", "file": ".claude/agents/zomato-pm.md"},
+    {"key": "memory", "col": 1, "row": 1, "kind": "box", "title": "Memory", "body": "Connections, which ticket belongs to which team, and your preferences. New entries need your yes. Stays on your computer.", "file": ".claude/agent-memory-local/"},
+    {"key": "report_skill", "col": 2, "row": 0, "kind": "box", "title": "Report skill", "body": "Asks for the period, gets the figures, reads sample reviews, writes the findings and builds the page. This project only.", "file": "/zomato-review-report"},
+    {"key": "email_skill", "col": 2, "row": 1, "kind": "box", "title": "Email skill", "body": "Asks who it is for and what you need, picks one framework and writes the email. Works in every project.", "file": "/email-draft"},
+    {"key": "guides", "col": 2, "row": 2, "kind": "box", "title": "Email guides", "body": "7 frameworks plus a check for busy readers, notes on 8 audiences, and a guide to your own voice.", "file": "frameworks, audiences, voice"},
+    {"key": "report_py", "col": 3, "row": 0, "kind": "box", "title": "Report script", "body": "Calculates the figures, prints sample reviews and builds the page from a fixed template.", "file": "report.py, template.html"},
+    {"key": "helpers", "col": 3, "row": 1, "kind": "box", "title": "Review scripts", "body": "Fetch public Play Store reviews without names, sort them into 9 fixed themes and count them.", "file": "fetch_reviews.py, themes.py, report_data.py"},
+    {"key": "check_py", "col": 3, "row": 2, "kind": "box", "title": "Email check script", "body": "Checks length, wording, links, recipients and the source of every figure. Saves the proof for each email.", "file": "check_email.py"},
+    {"key": "connect", "col": 3, "row": 3, "kind": "box", "title": "Connections", "body": "Claude artifacts for reports. Composio for Gmail, Jira and this Miro board.", "file": "Connectors"},
+    {"key": "page_gate", "col": 4, "row": 0, "kind": "gate", "title": "Report check", "body": "Stops the page if a finding is missing, an example doesn't match a real review, or the text seems to hold an email address or phone number.", "file": "Script: blocks"},
+    {"key": "email_gate", "col": 4, "row": 1, "kind": "gate", "title": "Email check", "body": "Runs again when the draft is saved. If the text hasn't passed, zomato-pm can't save it.", "file": "Hook: blocks"},
+    {"key": "reviewer", "col": 4, "row": 2, "kind": "gate", "title": "Second reviewer", "body": "A read-only agent that sees only the email and the report. It looks for claims the report doesn't support.", "file": "email-reviewer: advises"},
+    {"key": "send_block", "col": 4, "row": 3, "kind": "gate", "title": "Send block", "body": "Stops Claude from sending, replying to or forwarding email, even if you ask. Works in every project.", "file": "Hook: blocks"},
+    {"key": "out_report", "col": 5, "row": 0, "kind": "box", "title": "Private report", "body": "A Claude artifact for the period. Only you can see it until you share it.", "file": "report/<period>/"},
+    {"key": "out_draft", "col": 5, "row": 1, "kind": "box", "title": "Gmail draft", "body": "Saved in your Gmail with no recipients. The chat shows the link, not the email text.", "file": "emails/<name>/"},
+    {"key": "send", "col": 5, "row": 2, "kind": "you", "title": "You review and send", "body": "Edit the draft in Gmail, add the recipients and send it yourself.", "file": "Gmail"},
+    {"key": "jira", "col": 5, "row": 3, "kind": "box", "title": "Jira tickets", "body": "One ticket per team, only after your yes. Support and delivery have one each.", "file": "Jira"}
+  ],
+  "lower": [
+    {"key": "d_public", "col": 0, "kind": "box", "title": "On GitHub (public)", "body": "Code, the report skill, both agents, project notes and finished reports."},
+    {"key": "d_private", "col": 1, "kind": "box", "title": "On your computer only", "body": "Raw reviews, saved emails with their proof, and the agent's memory."},
+    {"key": "d_global", "col": 2, "kind": "box", "title": "Your global Claude folder", "body": "The email skill, your voice guide and the send block. Not part of this project."},
+    {"key": "d_current", "col": 3, "kind": "box", "title": "How this board stays current", "body": "When Claude finishes work, a hook compares the files with this board. If they differ, Claude is told to update it."},
+    {"key": "g_next", "col": 4, "kind": "gap", "title": "Not built yet", "body": "Monthly schedule, done checklist, run log, and a goal with a number to track."},
+    {"key": "g_risk", "col": 5, "kind": "gap", "title": "Known limits", "body": "Reviews come from an unofficial library that can break. The project has no saved automated tests."}
+  ],
+  "arrows": [["you", "agent"], ["you", "main"], ["main", "agent"], ["agent", "memory"], ["agent", "report_skill"], ["agent", "email_skill"], ["email_skill", "guides"], ["report_skill", "report_py"], ["report_py", "helpers"], ["report_py", "page_gate"], ["page_gate", "out_report"], ["email_skill", "check_py"], ["check_py", "email_gate"], ["reviewer", "email_gate"], ["email_gate", "out_draft"], ["out_draft", "send"], ["send_block", "send"]],
+  "changes": [
+    "26/12/2026: Architecture board and its automatic update check added.",
+    "26/12/2026: Email check, second reviewer and memory added to zomato-pm.",
+    "26/12/2026: Emails now go straight to Gmail drafts, not the chat."
+  ]
+}

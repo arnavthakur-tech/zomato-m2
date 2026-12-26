@@ -27,6 +27,19 @@ Main files:
 - `report_data.py`: writes totals only (no review text) to `report/YYYY-MM/`.
 - `report/index.html` and `report/app/index.html`: the two November 2026 pages, kept for reference. For new reports, change the skill's `assets/template.html` instead.
 
+## Keeping the architecture board current
+
+The owner follows how `zomato-pm` works on a private Miro board, so it must always match the files. `docs/architecture.json` is the source for the board. A Stop hook in `.claude/settings.json` compares the agents, skills, scripts, hooks and this file with the last update, and asks for one if they differ.
+
+After changing any of those, before committing or finishing:
+
+1. Read what changed, then update the boxes, arrows and gaps it affects in `docs/architecture.json`. Add a dated line at the top of `changes`. Keep each box under about 150 characters, in plain words. That file is public, so leave out account names, ids and private links.
+2. Run `.venv\Scripts\python .claude\scripts\architecture.py plan` and run the code it prints in Composio's remote workbench. It changes only the boxes that differ and leaves the rest of the board alone.
+3. Record the ids it prints with `architecture.py synced '<json>'`. If the code printed ERROR, don't record it: check the board first.
+4. Tell the owner in a line or two what changed on the board.
+
+If a change doesn't affect how the agent works, such as a typo, run `architecture.py unchanged "why"` and mention it. Never use that to skip an update. If Miro can't be reached, say the board is out of date. The owner's own notes and moved boxes on the board are kept, but text typed into one of its boxes is replaced when that box is next updated.
+
 ## Commands (PowerShell)
 
 ```powershell
