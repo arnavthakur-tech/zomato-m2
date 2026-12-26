@@ -4,3 +4,7 @@ __pycache__/
 
 # Raw reviews: may contain personal details, and can be fetched again
 data/
+
+# Emails, their evidence and the agent's memory: private, and this repository is public
+emails/
+.claude/agent-memory-local/
