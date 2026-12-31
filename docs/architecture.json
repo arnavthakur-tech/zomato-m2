@@ -21,18 +21,24 @@
     {"key": "out_report", "col": 5, "row": 0, "kind": "box", "title": "Private report", "body": "A Claude artifact for the period. Only you can see it until you share it.", "file": "report/<period>/"},
     {"key": "out_draft", "col": 5, "row": 1, "kind": "box", "title": "Gmail draft", "body": "Saved in your Gmail with no recipients. The chat shows the link, not the email text.", "file": "emails/<name>/"},
     {"key": "send", "col": 5, "row": 2, "kind": "you", "title": "You review and send", "body": "Edit the draft in Gmail, add the recipients and send it yourself.", "file": "Gmail"},
-    {"key": "jira", "col": 5, "row": 3, "kind": "box", "title": "Jira tickets", "body": "One ticket per team, only after your yes. Support and delivery have one each.", "file": "Jira"}
+    {"key": "jira", "col": 5, "row": 3, "kind": "box", "title": "Jira tickets", "body": "One ticket per team, only after your yes. Support and delivery have one each.", "file": "Jira"},
+    {"key": "compare_cmd", "col": 0, "row": 4, "kind": "you", "title": "You start a comparison", "body": "Type the command with a period, such as November 2026. This does not go through zomato-pm.", "file": "/swiggy-zomato-comparison"},
+    {"key": "compare_flow", "col": 2, "row": 4, "kind": "box", "title": "Comparison skill", "body": "A fixed script decides each stage. Separate agents collect, count, analyse, challenge, write and check. This project only.", "file": "workflow.js, run.mjs"},
+    {"key": "compare_py", "col": 3, "row": 4, "kind": "box", "title": "Comparison script", "body": "Fetches both apps for the same dates, counts them with the same rules and builds the draft page.", "file": "compare_reviews.py"},
+    {"key": "compare_gate", "col": 4, "row": 4, "kind": "gate", "title": "Comparison checks", "body": "Agents recount every figure, try to disprove each finding and check the draft. The script refuses unsupported numbers.", "file": "Agents and script: block"},
+    {"key": "compare_out", "col": 5, "row": 4, "kind": "box", "title": "Comparison draft", "body": "A page on your computer only, for you to approve. It is never published or put on GitHub.", "file": "data/compare/<period>/"}
   ],
   "lower": [
     {"key": "d_public", "col": 0, "kind": "box", "title": "On GitHub (public)", "body": "Code, the report skill, both agents, project notes and finished reports."},
-    {"key": "d_private", "col": 1, "kind": "box", "title": "On your computer only", "body": "Raw reviews, saved emails with their proof, and the agent's memory."},
+    {"key": "d_private", "col": 1, "kind": "box", "title": "On your computer only", "body": "Raw reviews, Swiggy comparisons, saved emails with their proof, and the agent's memory."},
     {"key": "d_global", "col": 2, "kind": "box", "title": "Your global Claude folder", "body": "The email skill, your voice guide and the send block. Not part of this project."},
     {"key": "d_current", "col": 3, "kind": "box", "title": "How this board stays current", "body": "When Claude finishes work, a hook compares the files with this board. If they differ, Claude is told to update it."},
     {"key": "g_next", "col": 4, "kind": "gap", "title": "Not built yet", "body": "Monthly schedule, done checklist, run log, and a goal with a number to track."},
     {"key": "g_risk", "col": 5, "kind": "gap", "title": "Known limits", "body": "Reviews come from an unofficial library that can break. The project has no saved automated tests."}
   ],
-  "arrows": [["you", "agent"], ["you", "main"], ["main", "agent"], ["agent", "memory"], ["agent", "report_skill"], ["agent", "email_skill"], ["email_skill", "guides"], ["report_skill", "report_py"], ["report_py", "helpers"], ["report_py", "page_gate"], ["page_gate", "out_report"], ["email_skill", "check_py"], ["check_py", "email_gate"], ["reviewer", "email_gate"], ["email_gate", "out_draft"], ["out_draft", "send"], ["send_block", "send"]],
+  "arrows": [["you", "agent"], ["you", "main"], ["main", "agent"], ["agent", "memory"], ["agent", "report_skill"], ["agent", "email_skill"], ["email_skill", "guides"], ["report_skill", "report_py"], ["report_py", "helpers"], ["report_py", "page_gate"], ["page_gate", "out_report"], ["email_skill", "check_py"], ["check_py", "email_gate"], ["reviewer", "email_gate"], ["email_gate", "out_draft"], ["out_draft", "send"], ["send_block", "send"], ["compare_cmd", "compare_flow"], ["compare_flow", "compare_py"], ["compare_py", "compare_gate"], ["compare_gate", "compare_out"]],
   "changes": [
+    "31/12/2026: Swiggy and Zomato comparison added as a skill. It works without Claude's workflow tool.",
     "26/12/2026: Architecture board and its automatic update check added.",
     "26/12/2026: Email check, second reviewer and memory added to zomato-pm.",
     "26/12/2026: Emails now go straight to Gmail drafts, not the chat."
